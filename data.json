@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "meta": {
     "updated_at": "2026-12-25",
     "timezone": "Europe/Istanbul",
@@ -13,21 +13,34 @@
       "name": "BİM",
       "distance_km": 1.2,
       "drive_minutes": 5,
-      "delivery_fee": 0.0
+      "delivery_fee": 0.0,
+      "logo_url": "",
+      "catalog_images": [
+        {
+          "title": "BİM Aktüel - Haftalık Katalog",
+          "valid_from": "2026-12-20",
+          "valid_to": "2027-01-05",
+          "image_url": ""
+        }
+      ]
     },
     {
       "id": "a101",
       "name": "A101",
       "distance_km": 1.6,
       "drive_minutes": 6,
-      "delivery_fee": 19.9
+      "delivery_fee": 19.9,
+      "logo_url": "",
+      "catalog_images": []
     },
     {
       "id": "migros",
       "name": "Migros",
       "distance_km": 2.8,
       "drive_minutes": 10,
-      "delivery_fee": 29.9
+      "delivery_fee": 29.9,
+      "logo_url": "",
+      "catalog_images": []
     }
   ],
   "products": [
@@ -41,7 +54,21 @@
       "unit_amount": 1.0,
       "base_unit": "L",
       "icon_key": "dairy",
-      "accent_color": "0xFF20B8A5"
+      "accent_color": "0xFF20B8A5",
+      "image_url": ""
+    },
+    {
+      "id": "p_yag_5l",
+      "barcode": "8690000000001",
+      "name": "Ayçiçek Yağı",
+      "brand": "Komili",
+      "category": "Temel Gıda",
+      "unit": "5 L",
+      "unit_amount": 5.0,
+      "base_unit": "L",
+      "icon_key": "oil",
+      "accent_color": "0xFFE6A82E",
+      "image_url": ""
     }
   ],
   "store_prices": [
@@ -54,8 +81,29 @@
     },
     {
       "product_id": "p_sut_1l",
+      "store_id": "a101",
+      "regular_price": 39.5,
+      "updated_at": "2026-12-25",
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "product_id": "p_sut_1l",
       "store_id": "migros",
       "regular_price": 44.9,
+      "updated_at": "2026-12-25",
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "product_id": "p_yag_5l",
+      "store_id": "bim",
+      "regular_price": 345.0,
+      "updated_at": "2026-12-25",
+      "stock_status": "IN_STOCK"
+    },
+    {
+      "product_id": "p_yag_5l",
+      "store_id": "migros",
+      "regular_price": 369.0,
       "updated_at": "2026-12-25",
       "stock_status": "IN_STOCK"
     }
@@ -67,9 +115,8 @@
       "discount_price": 33.5,
       "start_date": "2026-12-20",
       "end_date": "2027-01-05",
-      "brochure_title": "BİM Aktüel - Haftanın Önerileri"
+      "brochure_title": "BİM Aktüel - Haftanın Önerileri",
+      "brochure_image_url": ""
     }
-  ],
-  "mağaza_fiyatları": [],
-  "kampanyalar": []
+  ]
 }
